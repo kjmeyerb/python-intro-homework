@@ -2,9 +2,9 @@ import os
 import requests
 
 def get_countries():
-    API_KEY = os.environ.get("REST_COUNTRIES_API_KEY")
+    API_KEY = os.environ.get("RESTCOUNTRIES_API_KEY")
     if not API_KEY:
-        print("No API key found. Set REST_COUNTRIES_API_KEY and try again.")
+        print("No API key found. Set RESTCOUNTRIES_API_KEY and try again.")
         exit()
 
     url= 'https://api.restcountries.com/countries/v5?response_fields=names.common,capitals,region,population'
