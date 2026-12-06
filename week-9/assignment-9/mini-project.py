@@ -42,7 +42,7 @@ def menu():
             if valid_choice == False:
                 raise ValueError
             return int(choice)
-        except TypeError, ValueError:
+        except ValueError:
             print(f"\n Not a valid option. Try again. \n")
 
 def search_by_name(cleaned_countries):
